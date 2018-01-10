@@ -1,2 +1,7 @@
-Welcome to the MyFirstGame wiki!
-[ああああああ](https://github.com/so-1/MyFirstGame.wiki.git)
+###  実装した内容
+* Androidで戻るボタンを実装する。
+* タップした部分の色を認識させる。
+* ステージを移動させる。
+
+###  思わぬ落とし穴
+* Unity Remote5 は一度Unityを再起動しないと動かない。
