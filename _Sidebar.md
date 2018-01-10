@@ -1,2 +1,2 @@
 ## 基本動作について
-[戻るボタンの実装](https://github.com/so-1/MyFirstGame/wiki/AndroidReturn)
+[戻るボタンの実装](https://github.com/so-1/MyFirstGame/wiki/戻るボタンを実装する)
