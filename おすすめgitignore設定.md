@@ -1,1 +1,1 @@
-[おすすめgitignore設定](gitignore/Unity.gitignore)
+[おすすめgitignore設定](https://github.com/github/gitignore/blob/master/Unity.gitignore)
