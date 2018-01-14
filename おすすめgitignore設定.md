@@ -1,0 +1,1 @@
+[おすすめgitignore設定](gitignore/Unity.gitignore)
